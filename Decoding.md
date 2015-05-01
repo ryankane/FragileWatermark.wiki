@@ -9,7 +9,8 @@
      1. Decrypt Cr” with the private-key to produce the decrypted hash.
   3. The hash (a) is XORed with the watermark (b) to produce Wr”.
   4. Test the difference between the extracted watermark and the original watermark.
-4. Recombine all the blocks Xr to produce the watermarked image.
+  5. Mark the block if the watermarks do not match.
+4. Recombine all the blocks Zr’ to reproduce the original image.
 
 
 ![Decoding](http://i.imgur.com/4ap9CkR.png)
