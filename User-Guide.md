@@ -1,5 +1,3 @@
-# User Guide
-
 ## Main View
 
 Upon launching the app, you will be presented with the following graphical interface. There are application menus, image viewers, and upload/export buttons.
