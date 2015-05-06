@@ -1,3 +1,11 @@
+# Table of contents
+
+* [Introduction](#introduction)
+* [Algorithm](#algorithm)
+  * [Encoding](#encoding)
+  * [Decoding](#decoding)
+* [Citations](#citations)
+
 # Introduction
 
 >A fragile watermark is simply a mark likely to become undetectable after an original is modified in any way.
