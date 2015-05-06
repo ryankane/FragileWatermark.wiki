@@ -1,4 +1,13 @@
-## Main View
+# Table of contents
+
+* [Main View](#main-view)
+* [Menus](#menus)
+  * [File](#file-menu)
+  * [Edit](#edit-menu)
+  * [Help](#help-menu)
+* [Config Editor](#config-editor)
+
+# Main View
 
 Upon launching the app, you will be presented with the following graphical interface. There are application menus, image viewers, and upload/export buttons.
 
@@ -8,11 +17,11 @@ Upon launching the app, you will be presented with the following graphical inter
 * **`(2)`** **Choose Watermark Image** - The watermark that will the used to encode or decode the source image.
 * **`(3)`** **Export Image** - Save the resulting encoded or decoded image.
 
-## Menus
+# Menus
 
 ![Menus][2]
 
-### File Menu
+## File Menu
 
 * **`(4)`** **Clear Images** - Clear all the currently loaded images.
 * **`(5)`** **Encode** - Encode the chosen source image with the watermark. This will produce an encoded image which will be drawn in the output panel.
@@ -20,16 +29,16 @@ Upon launching the app, you will be presented with the following graphical inter
 * **`(7)`** **Generate Keys** - Generate private/public key pairs. These are 1024 bit RSA keys. You can choose where they are saved/loaded through the `appconfig.properties` file. Once the keys have been generated, you cannot re generate new keys unless you delete them, move them, or change the configuration for where they are located.
 * **`(8)`** **Exit** - Exit the application.
 
-### Edit Menu
+## Edit Menu
 
 * **`(9)`** **Edit Config** - Launches an editor which will allow you to edit the `appconfig.properties` file.
 * **`(10)`** **Scale Images** - When this option is checked (default), images will be scaled to fit the view panel. If this configuration is turned off, images will be drawn at full scale starting at the top-left of the image panel.
 
-### Help Menu
+## Help Menu
 
 * **`(11)`** **About** - This launches a dialog which displays information about the application.
 
-## Config Editor
+# Config Editor
 
 The following editor has been developed specifically for this application. The editor offers the ability to save, undo, redo, and scale font size.
 
